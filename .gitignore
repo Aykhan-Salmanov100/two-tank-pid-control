@@ -1,0 +1,24 @@
+# MATLAB / Simulink artifacts
+*.asv               # autosave files
+*.m~                # editor backups
+*.autosave
+*.slxc              # Simulink cache
+slprj/              # Simulink build / code-generation folder
+sccprj/
+*.mex*              # compiled MEX files
+*.mat               # data files (remove this line if you want to track data)
+
+# Simulink backup of the model
+*.slx.bak
+*.slx.original
+*.slx.r20*          # version-converted copies
+
+# Generated code / build output
+codegen/
+*.tlc.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
